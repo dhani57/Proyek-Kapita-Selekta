@@ -1,0 +1,25 @@
+database:
+  type: "ChromaDB"
+  path: "./vectorstore"
+
+embeddings:
+  model: "HuggingFace"
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+
+retriever:
+  type: "BM25"
+  parameters:
+    k1: 1.5
+    b: 0.75
+
+llm:
+  model: "ChatOpenAI"
+  temperature: 0.7
+  max_tokens: 150
+
+chatbot:
+  persona: "friendly midwife"
+  safety_rules:
+    - "Always prioritize the health and safety of the mother and baby."
+    - "Provide evidence-based information."
+    - "Encourage consulting a healthcare professional for serious concerns."

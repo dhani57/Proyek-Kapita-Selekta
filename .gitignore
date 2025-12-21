@@ -1,0 +1,169 @@
+# ===== FILE SENSITIF & KONFIGURASI =====
+# File .env berisi API keys dan kredensial sensitif
+.env
+.env.local
+.env.*.local
+*.env
+
+# File konfigurasi dengan kredensial
+config.local.yaml
+secrets.yaml
+
+# ===== PYTHON =====
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ===== DATABASE FILES (BESAR) =====
+# ChromaDB - file database vector store
+*.sqlite3
+*.sqlite
+*.db
+chroma_db/
+src/data/chroma_db/
+data/chroma_db/
+
+# Backup database
+*.sql
+*.dump
+
+# ===== DATA PROCESSING (BESAR) =====
+# Processed data yang bisa di-generate ulang
+data/processed/*
+!data/processed/.gitkeep
+src/data/processed/*
+!src/data/processed/.gitkeep
+
+# Cache data
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+
+# ===== MACHINE LEARNING / AI =====
+# Model files (biasanya besar)
+*.pth
+*.pt
+*.ckpt
+*.model
+*.weights
+models/
+checkpoints/
+
+# Embeddings cache
+embeddings/
+*.npy
+*.npz
+
+# ===== IDE & EDITOR =====
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ===== OS FILES =====
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===== LOGS & TEMPORARY =====
+*.log
+logs/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ===== LARAGON / SERVER =====
+# Laragon specific
+.laragon/
+
+# ===== DOKUMENTASI LOKAL =====
+# File presentasi lokal (optional - hapus jika ingin di-push)
+*.pptx
+*.ppt
+
+# ===== BACKUP FILES =====
+*.bak
+*.backup
+*.orig
+*~
